@@ -1,0 +1,4 @@
+It's the first file i am creating
+Python
+SQL
+Power BI
